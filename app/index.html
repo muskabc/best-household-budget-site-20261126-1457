@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Household Ledger — a home budget planner</title>
+<meta name="description" content="A household budget site: monthly overview, category budgets, transactions, savings goals, recurring bills and a year of trends.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='4' width='28' height='24' rx='3' fill='%232f5d50'/%3E%3Cpath d='M8 12h16M8 18h10M8 24h13' stroke='%23faf6ee' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="30" height="30"><rect x="2" y="4" width="28" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M8 12h16M8 18h10M8 24h13" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+    </span>
+    <span class="brand-text">The Household <em>Ledger</em></span>
+  </a>
+  <nav class="mainnav" aria-label="Sections">
+    <a href="#/" data-nav="overview">Overview</a>
+    <a href="#/budgets" data-nav="budgets">Budgets</a>
+    <a href="#/transactions" data-nav="transactions">Transactions</a>
+    <a href="#/goals" data-nav="goals">Savings goals</a>
+    <a href="#/bills" data-nav="bills">Bills</a>
+    <a href="#/trends" data-nav="trends">Year in review</a>
+    <a href="#/planner" data-nav="planner">What-if planner</a>
+  </nav>
+  <div class="month-chip" id="monthChip">November 2026</div>
+</header>
+
+<main id="app" class="page" tabindex="-1"></main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p><strong>The Household Ledger</strong> — one family's money, kept in the open. Every figure on this site is worked out in your browser from the ledger in <code>data.js</code>; nothing leaves the page.</p>
+    <nav aria-label="Footer">
+      <a href="#/">Overview</a> · <a href="#/budgets">Budgets</a> · <a href="#/transactions">Transactions</a> · <a href="#/goals">Savings goals</a> · <a href="#/bills">Bills</a> · <a href="#/trends">Year in review</a> · <a href="#/planner">What-if planner</a>
+    </nav>
+    <p class="fineprint">Household of four · two incomes · one mortgage · figures in US dollars · updated 26 November 2026</p>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
